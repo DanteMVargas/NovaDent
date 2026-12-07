@@ -79,9 +79,8 @@ export const Footer: React.FC = () => {
 
         </div>
 
-        <div className="pt-8 border-t border-slate-800 text-center flex flex-col sm:flex-row items-center justify-between text-slate-500 gap-4">
-          <p>© 2026 NovaDent Lima Centro. Desarrollado con React, Node y shadcn/ui.</p>
-          <p className="text-[11px]">Diseñado en blanco, azul médico y verde menta para una experiencia dental moderna en Lima, Perú.</p>
+        <div className="pt-8 border-t border-slate-800 text-center text-slate-500">
+          <p>© 2026 NovaDent Lima Centro. Todos los derechos reservados.</p>
         </div>
 
       </div>

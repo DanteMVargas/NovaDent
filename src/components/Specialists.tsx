@@ -1,5 +1,6 @@
 import React from "react";
 import { Badge } from "@/components/ui/badge";
+import draValeriaImg from "@/assets/dra-valeria.jpg";
 
 export const Specialists: React.FC = () => {
   const doctors = [
@@ -8,7 +9,7 @@ export const Specialists: React.FC = () => {
       cop: "COP: 28415 • RNE: 1420",
       specialty: "Especialista en Estética y Rehabilitación Oral",
       bio: "Graduada con honores de la UNMSM. Más de 10 años devolviendo sonrisas naturales con carillas cerámicas y blanqueamiento láser.",
-      img: "https://images.unsplash.com/photo-1594824813589-9a2cfb2f704d?auto=format&fit=crop&w=400&q=80",
+      img: draValeriaImg,
       accent: "border-sky-100",
     },
     {
